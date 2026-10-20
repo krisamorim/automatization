@@ -1,4 +1,4 @@
-from functions import altTab
+from automatization.empython.CreateReport.NC.StatusReportNC.functions import altTab
 
 def YesNoOption(Txt):
     Choose1 = int(input(Txt))

@@ -1,5 +1,5 @@
 # import pyautogui
-import variables as vari
+import automatization.empython.CreateReport.NC.VMcomIE.variables as vari
 import creden
 from selenium import webdriver
 from selenium.webdriver.edge.service import Service
@@ -7,8 +7,8 @@ from selenium.webdriver.edge.options import Options
 from selenium.webdriver.common.by import By
 from selenium.common.exceptions import NoSuchElementException
 from time import sleep
-import handleFile
-import updateDB
+import automatization.empython.CreateReport.NC.VMcomIE.handleFile as handleFile
+import automatization.empython.CreateReport.NC.VMcomIE.updateDB as updateDB
 
 
 # Caminho para o WebDriver do Microsoft Edge
